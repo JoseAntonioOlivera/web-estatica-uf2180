@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Explora Murcia</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Murcia, que bonica.</h1>
+        <h2>Alumno: Jose Antonio Olivera Jaén</h2>
+        <nav>
+            <a href="#ciudad">Ciudad</a>
+            <a href="#gastro">Gastronomía</a>
+            <a href="#musica">Música</a>
+            <a href="#test">Test</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="grid-info">
+            <section id="ciudad" class="card">
+                <h2>La Ciudad</h2>
+                <p>Conocida por su Catedral barroca y el ambientazo de la Plaza de las Flores.</p>
+            </section>
+
+            <section id="gastro" class="card">
+                <h2>Gastronomía</h2>
+                <p>Tierra del zarangollo, el paparajote y el icónico pastel de carne.</p>
+            </section>
+
+            <section id="musica" class="card">
+                <h2>Cultura Musical</h2>
+                <p>Cuna de festivales como WARM UP y bandas como Viva Suecia.</p>
+            </section>
+        </div>
+
+        <div class="interaccion">
+            <button id="btnDato">¿Sabías que...?</button>
+            <p id="txtDato"></p>
+        </div>
+
+        <!-- Test -->
+        <section id="test" class="test-container">
+            <h2>¿Qué tan Murciano eres?</h2>
+            <form id="formMurciano">
+                <div class="campo">
+                    <label>¿Te comes la hoja del paparajote?</label>
+                    <select id="hoja">
+                        <option value="0">Sí, entera</option>
+                        <option value="1">No, solo el rebozado</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label>¿Cómo pides una cerveza?</label>
+                    <select id="caña">
+                        <option value="1">¡Una Marinera y una Estrella!</option>
+                        <option value="0">Una caña normal</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Calcular Murcianía</button>
+            </form>
+            <h3 id="resultadoMurciano"></h3>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
